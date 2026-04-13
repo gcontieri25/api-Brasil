@@ -1,0 +1,105 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #009c3b, #002776);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Container principal */
+.container {
+  text-align: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+/* Título */
+h1 {
+  color: #ffdf00;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+/* Explicação */
+.explicacao {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Botão */
+button {
+  padding: 12px 25px;
+  margin: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #ffdf00;
+  color: #002776;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #f5c400;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Lista */
+.lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  transition: 0.3s;
+  border-top: 5px solid #009c3b;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Texto dos cards */
+.card p {
+  margin: 8px 0;
+}
+
+/* Erro */
+.erro {
+  color: #ff4d4d;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .card {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
